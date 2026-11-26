@@ -1,39 +1,59 @@
 ## 👋🏾 Salut, I'm Thara (she/her)
 
-I'm a Product Designer and Software Engineer. I design and build digital products end to end, from user research and Figma prototypes to accessible, production-ready front-end experiences. I also ship LLM features on the OpenAI API. MS in Computer Science, Northeastern University.
+I'm a **Product Designer & Design Engineer** with a background in architecture and computer science. I take digital products from user research and interaction design through prototyping and working code, combining **Figma, React, TypeScript, Claude Code, and Figma Make**. I also design and build AI-powered experiences using the OpenAI API.
 
-Today I lead product design and front-end development at [Northeastern Global News](https://news.northeastern.edu), bringing together research, design systems, accessibility, analytics and A/B testing. My work there has increased page views by 136% and topic engagement by 64%.
+I hold an **MS in Computer Science from Northeastern University**.
 
-Previously Software Engineer at Audible, an Amazon company, across web and native iOS: a full-stack internal tool in React, TypeScript, Java and AWS for 30,000+ users, then the Audible iOS app in Swift, SwiftUI, UIKit and Objective-C. Before that, Computer Scientist at NAVAIR.
+Currently, I lead product design and contribute to frontend development at [Northeastern Global News](https://news.northeastern.edu), working across UX research, design systems, accessibility, analytics, and experimentation. My work has contributed to **136% growth in quarterly page views** and a **64% lift in topic clicks**.
 
-I'm especially interested in human-centered AI, design systems, B2C products, and spatial computing (AR/VR/XR). Currently starting a Graduate Certificate in AI Applications at Northeastern.
+Previously, I worked as a Software Engineer at **Audible (Amazon)**, building React and TypeScript tools for 30,000+ users and developing production iOS features in Swift. I also worked as a Computer Scientist at NAVAIR.
 
-Outside of work I love music, dancing, travel, and finding inspiration in art and architecture.
+I'm particularly interested in **human-centered AI, inclusive design, accessibility, design systems, and emerging interfaces**. My long-term focus is building AI products that are useful, trustworthy, and accessible to more people.
 
-### Mosaic, an LLM-powered reflection app
+Outside of work, I enjoy music, dancing, travel, photography, and finding inspiration in art and architecture.
 
-[Repo](https://github.com/thara-messeroux/mosaic) | [Live app](https://mosaic-blond.vercel.app)
+### ✨ Featured Projects
 
-React, TypeScript, Supabase, OpenAI. The AI engineering decisions I made:
+#### AI Financial Review Workspace
+**Product Design · Design Engineering · Human-AI Interaction**
 
-- Every model call runs server-side in a Supabase Edge Function, so the API key never reaches the browser
-- Structured JSON outputs, parsed and validated on the way back, with explicit handling for model refusals, empty responses and malformed JSON
-- System prompts carrying explicit behavioral guardrails, since the app handles personal reflections
-- Token caps, temperature control and a per-user daily call limit to keep costs bounded
-- A multi-turn adaptive flow where each question is generated from the answers so far
-- Postgres schema with row level security across every table, and separate anon and service-role clients
+[Live Demo](https://thara-messeroux.github.io/review-workspace/) · [GitHub](https://github.com/thara-messeroux/review-workspace)
 
-### Also pinned
+Designed and built an interactive financial review prototype that helps credit analysts verify AI-extracted information before approval.
 
-- **TrailTales** Python and Django, PostgreSQL, full CRUD, relational models and schema migrations
-- **Commencement CMS** Node, Express, MongoDB, session-based auth, designed and built end to end
-- **NGN category landing prototypes** responsive HTML and CSS directions built for editorial review at Northeastern Global News
-- **Mastermind** a Python codebreaking game with an algorithmic opponent, covered by unit tests
+- Created an evidence-first workflow separating AI outputs, source documents, and human decisions.
+- Built responsive interfaces, review and approval flows, reusable components, and error states.
+- Used React, TypeScript, and Claude Code to iterate from design concepts to a deployed prototype.
 
-### Working with
+#### Mosaic | AI-Powered Reflection App
+**Full-Stack Engineering · AI Product Design · LLM Integration**
 
-`TypeScript` `React` `Next.js` `JavaScript` `HTML/CSS` `Python` `Django` `Node` `Express` `PostgreSQL` `MongoDB` `Supabase` `OpenAI API` `Swift` `Java` `PHP` `AWS` `Figma`
+[Live App](https://mosaic-blond.vercel.app) · [GitHub](https://github.com/thara-messeroux/mosaic)
 
-### Elsewhere
+Designed, built, and deployed a full-stack AI application using React, TypeScript, Supabase, PostgreSQL, and the OpenAI API.
 
-[Portfolio](https://tharamesseroux.com) | [LinkedIn](https://www.linkedin.com/in/tharamesseroux/) | messeroux.t@northeastern.edu
+- Built adaptive, multi-turn AI interactions that respond to user input.
+- Secured model calls through server-side Edge Functions, with structured outputs, validation, refusal handling, and per-user rate limits.
+- Added behavioral guardrails to system prompts and token limits to manage AI reliability and costs.
+- Designed the database with Row Level Security and separate client privileges to protect user data.
+
+### 🛠️ Skills & Tools
+
+**Product Design & UX**  
+`Figma` `FigJam` `UX Research` `Interaction Design` `Prototyping` `Usability Testing` `Accessibility` `WCAG` `Design Systems`
+
+**Design Engineering & Frontend**  
+`React` `TypeScript` `Next.js` `JavaScript` `HTML/CSS` `Storybook` `Responsive Design` `React Testing Library`
+
+**AI & Development Workflows**  
+`Claude Code` `Figma Make` `OpenAI API` `AI-Assisted Prototyping` `LLM Integration` `Prompt Engineering`
+
+**Full-Stack & Cloud**  
+`Python` `Django` `Node.js` `Express` `PostgreSQL` `Supabase` `AWS` `SQL` `Java` `Swift` `PHP` `Git`
+
+**Experimentation & Analytics**  
+`A/B Testing` `Adobe Target` `Microsoft Clarity` `Hotjar` `Parse.ly`
+
+### 🔗 Connect
+
+[Portfolio](https://tharamesseroux.com) · [LinkedIn](https://www.linkedin.com/in/tharamesseroux/) · [Email](mailto:messeroux.t@northeastern.edu)
